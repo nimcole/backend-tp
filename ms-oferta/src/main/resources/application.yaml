@@ -1,0 +1,34 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: ms-oferta
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/turismo?currentSchema=oferta}
+    username: ${POSTGRES_USER:turismo}
+    password: ${POSTGRES_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        default_schema: oferta
+        format_sql: true
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          jwk-set-uri: ${KEYCLOAK_JWK_URI:http://localhost:8080/realms/turismo/protocol/openid-connect/certs}
+
+# Configuración del cliente externo Open-Meteo
+openmeteo:
+  base-url: ${OPENMETEO_BASE_URL:https://api.open-meteo.com/v1/forecast}
+  connect-timeout-ms: ${OPENMETEO_CONNECT_TIMEOUT:3000}
+  read-timeout-ms: ${OPENMETEO_READ_TIMEOUT:5000}
+  horizonte-maximo-dias: 14
+
+app:
+  zona-horaria: ${ZONA_HORARIA:America/Argentina/Cordoba}
