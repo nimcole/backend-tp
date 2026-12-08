@@ -1,0 +1,15 @@
+com\turismo\common\dto\LiberacionCupoDTO.class
+com\turismo\common\excepciones\ReglaNegocioException.class
+com\turismo\common\enums\NivelDificultad.class
+com\turismo\common\dto\ReevaluacionRespuestaDTO.class
+com\turismo\common\excepciones\ErrorRespuesta.class
+com\turismo\common\seguridad\Claims.class
+com\turismo\common\excepciones\ServicioExternoException.class
+com\turismo\common\enums\EstadoReserva.class
+com\turismo\common\excepciones\ExcepcionBase.class
+com\turismo\common\dto\ParticipanteDTO.class
+com\turismo\common\dto\VerificacionRespuestaDTO.class
+com\turismo\common\enums\EstadoSalida.class
+com\turismo\common\dto\VerificacionSolicitudDTO.class
+com\turismo\common\seguridad\Roles.class
+com\turismo\common\excepciones\AccesoDenegadoPropiedadException.class

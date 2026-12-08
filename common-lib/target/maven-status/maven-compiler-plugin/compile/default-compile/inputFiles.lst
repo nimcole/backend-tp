@@ -1,0 +1,15 @@
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\dto\LiberacionCupoDTO.java
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\dto\ParticipanteDTO.java
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\dto\ReevaluacionRespuestaDTO.java
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\dto\VerificacionRespuestaDTO.java
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\dto\VerificacionSolicitudDTO.java
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\enums\EstadoReserva.java
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\enums\EstadoSalida.java
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\enums\NivelDificultad.java
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\excepciones\AccesoDenegadoPropiedadException.java
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\excepciones\ErrorRespuesta.java
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\excepciones\ExcepcionBase.java
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\excepciones\ReglaNegocioException.java
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\excepciones\ServicioExternoException.java
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\seguridad\Claims.java
+C:\Users\notebook\Desktop\2026\Backend\TPI\TPI_backend\tpi_backend\common-lib\src\main\java\com\turismo\common\seguridad\Roles.java

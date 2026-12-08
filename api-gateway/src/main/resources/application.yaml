@@ -1,0 +1,24 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: api-gateway
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          jwk-set-uri: ${KEYCLOAK_JWK_URI:http://localhost:8080/realms/turismo/protocol/openid-connect/certs}
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: ms-oferta
+              uri: ${OFERTA_URL:http://localhost:8082}
+              predicates:
+                - Path=/prestadores/**,/actividades/**,/salidas/**
+            - id: ms-reservas
+              uri: ${RESERVAS_URL:http://localhost:8083}
+              predicates:
+                - Path=/reservas/**
